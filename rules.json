@@ -1,0 +1,17 @@
+{
+    "sql_injection": [
+        "union select",
+        "or 1=1",
+        "drop table",
+        "--"
+    ],
+    "xss": [
+        "<script>",
+        "javascript:",
+        "onerror="
+    ],
+    "directory_traversal": [
+        "../",
+        "/etc/passwd"
+    ]
+}

@@ -1,0 +1,45 @@
+2026-01-21 10:01:02,115 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-01-21 10:01:02,115 - [33mPress CTRL+C to quit[0m
+2026-01-21 10:01:02,116 -  * Restarting with stat
+2026-01-21 10:01:02,394 -  * Debugger is active!
+2026-01-21 10:01:02,398 -  * Debugger PIN: 139-335-127
+2026-01-21 10:01:31,450 - 127.0.0.1 - - [21/Jan/2026 10:01:31] "GET / HTTP/1.1" 200 -
+2026-01-21 10:01:31,517 - 127.0.0.1 - - [21/Jan/2026 10:01:31] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-01-21 10:01:40,970 - DETECTED: SQL_INJECTION from IP: 127.0.0.1
+2026-01-21 10:01:40,971 - 127.0.0.1 - - [21/Jan/2026 10:01:40] "[31m[1mGET /?search='%20OR%201=1 HTTP/1.1[0m" 403 -
+2026-01-21 10:01:45,821 - DETECTED: XSS_ATTACK from IP: 127.0.0.1
+2026-01-21 10:01:45,822 - 127.0.0.1 - - [21/Jan/2026 10:01:45] "[31m[1mGET /?q=<script>alert(1)</script> HTTP/1.1[0m" 403 -
+2026-01-21 10:01:49,501 - 127.0.0.1 - - [21/Jan/2026 10:01:49] "GET /dashboard HTTP/1.1" 200 -
+2026-01-21 10:02:10,972 - 127.0.0.1 - - [21/Jan/2026 10:02:10] "GET / HTTP/1.1" 200 -
+2026-01-21 10:23:01,959 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-01-21 10:23:01,960 - [33mPress CTRL+C to quit[0m
+2026-01-21 10:23:01,965 -  * Restarting with stat
+2026-01-21 10:23:03,344 -  * Debugger is active!
+2026-01-21 10:23:03,353 -  * Debugger PIN: 139-335-127
+2026-01-21 10:23:40,579 - DETECTED: SQL_INJECTION from IP: 127.0.0.1
+2026-01-21 10:23:40,580 - 127.0.0.1 - - [21/Jan/2026 10:23:40] "[31m[1mGET /?search='%20OR%201=1 HTTP/1.1[0m" 403 -
+2026-01-21 10:23:40,661 - 127.0.0.1 - - [21/Jan/2026 10:23:40] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-01-21 10:24:45,616 - DETECTED: XSS_ATTACK from IP: 127.0.0.1
+2026-01-21 10:24:45,618 - 127.0.0.1 - - [21/Jan/2026 10:24:45] "[31m[1mGET /?q=<script>alert(1)</script> HTTP/1.1[0m" 403 -
+2026-01-21 10:25:30,568 - DETECTED: XSS_ATTACK from IP: 127.0.0.1
+2026-01-21 10:25:30,569 - 127.0.0.1 - - [21/Jan/2026 10:25:30] "[31m[1mGET /?q=<script>alert(1)</script> HTTP/1.1[0m" 403 -
+2026-01-21 10:25:31,272 - DETECTED: XSS_ATTACK from IP: 127.0.0.1
+2026-01-21 10:25:31,273 - 127.0.0.1 - - [21/Jan/2026 10:25:31] "[31m[1mGET /?q=<script>alert(1)</script> HTTP/1.1[0m" 403 -
+2026-01-21 10:25:31,882 - DETECTED: XSS_ATTACK from IP: 127.0.0.1
+2026-01-21 10:25:31,883 - 127.0.0.1 - - [21/Jan/2026 10:25:31] "[31m[1mGET /?q=<script>alert(1)</script> HTTP/1.1[0m" 403 -
+2026-01-21 10:25:32,769 - DETECTED: XSS_ATTACK from IP: 127.0.0.1
+2026-01-21 10:25:32,770 - 127.0.0.1 - - [21/Jan/2026 10:25:32] "[31m[1mGET /?q=<script>alert(1)</script> HTTP/1.1[0m" 403 -
+2026-01-21 10:25:33,502 - DETECTED: XSS_ATTACK from IP: 127.0.0.1
+2026-01-21 10:25:33,503 - 127.0.0.1 - - [21/Jan/2026 10:25:33] "[31m[1mGET /?q=<script>alert(1)</script> HTTP/1.1[0m" 403 -
+2026-01-21 10:25:34,223 - DETECTED: XSS_ATTACK from IP: 127.0.0.1
+2026-01-21 10:25:34,224 - 127.0.0.1 - - [21/Jan/2026 10:25:34] "[31m[1mGET /?q=<script>alert(1)</script> HTTP/1.1[0m" 403 -
+2026-01-21 10:25:35,030 - DETECTED: XSS_ATTACK from IP: 127.0.0.1
+2026-01-21 10:25:35,030 - 127.0.0.1 - - [21/Jan/2026 10:25:35] "[31m[1mGET /?q=<script>alert(1)</script> HTTP/1.1[0m" 403 -
+2026-01-21 10:25:35,706 - DETECTED: XSS_ATTACK from IP: 127.0.0.1
+2026-01-21 10:25:35,707 - 127.0.0.1 - - [21/Jan/2026 10:25:35] "[31m[1mGET /?q=<script>alert(1)</script> HTTP/1.1[0m" 403 -
+2026-01-21 10:25:36,418 - DETECTED: XSS_ATTACK from IP: 127.0.0.1
+2026-01-21 10:25:36,419 - 127.0.0.1 - - [21/Jan/2026 10:25:36] "[31m[1mGET /?q=<script>alert(1)</script> HTTP/1.1[0m" 403 -
+2026-01-21 10:25:37,282 - BLOCKED: Rate Limit Exceeded - IP: 127.0.0.1
+2026-01-21 10:25:37,284 - 127.0.0.1 - - [21/Jan/2026 10:25:37] "[31m[1mGET /?q=<script>alert(1)</script> HTTP/1.1[0m" 429 -
